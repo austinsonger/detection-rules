@@ -67,7 +67,7 @@
     },
     "interval": {
       "description": "Interval",
-      "pattern": "\\d+[mshd]",
+      "pattern": "^\\d+[mshd]$",
       "type": "string"
     },
     "license": {
@@ -137,7 +137,7 @@
     },
     "rule_id": {
       "description": "UUIDString",
-      "pattern": "[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}",
+      "pattern": "^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$",
       "type": "string"
     },
     "rule_name_override": {
@@ -207,7 +207,7 @@
               },
               "reference": {
                 "description": "TacticURL",
-                "pattern": "https://attack.mitre.org/tactics/TA[0-9]+/",
+                "pattern": "^https://attack.mitre.org/tactics/TA[0-9]+/$",
                 "type": "string"
               }
             },
@@ -230,7 +230,7 @@
                 },
                 "reference": {
                   "description": "TechniqueURL",
-                  "pattern": "https://attack.mitre.org/techniques/T[0-9]+/",
+                  "pattern": "^https://attack.mitre.org/techniques/T[0-9]+/$",
                   "type": "string"
                 },
                 "subtechnique": {
@@ -245,7 +245,7 @@
                       },
                       "reference": {
                         "description": "SubTechniqueURL",
-                        "pattern": "https://attack.mitre.org/techniques/T[0-9]+/[0-9]+/",
+                        "pattern": "^https://attack.mitre.org/techniques/T[0-9]+/[0-9]+/$",
                         "type": "string"
                       }
                     },
