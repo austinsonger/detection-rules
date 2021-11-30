@@ -7,7 +7,8 @@ integration = "aws"
 [rule]
 author = ["Austin Songer"]
 description = """
-Identifies the modification or deletion of an Amazon Relational Database Service (RDS) Aurora database instance.
+Identifies the modification or deletion of an Amazon Relational Database Service (RDS) Aurora database instance. An Adversary may destroy
+data to interrupt availability to systems, services, and network resources.
 """
 false_positives = [
     """
